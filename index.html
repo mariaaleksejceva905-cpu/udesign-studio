@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>U — Product Design Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=5" />
+</head>
+<body>
+  <div class="page">
+    <!-- Header -->
+    <header class="header">
+      <nav class="nav" aria-label="Primary">
+        <a href="#home" class="nav__link nav__link--active">Home</a>
+        <a href="#about" class="nav__link">About</a>
+        <a href="#projects" class="nav__link">Projects</a>
+        <a href="#contacts" class="nav__link">Contacs</a>
+      </nav>
+      <a href="#home" class="brand-mark" aria-label="U studio home">U</a>
+      <button
+        type="button"
+        class="burger"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+      <nav class="mobile-menu__nav" aria-label="Mobile navigation">
+        <a href="#home" class="mobile-menu__link mobile-menu__link--active">Home</a>
+        <a href="#about" class="mobile-menu__link">About</a>
+        <a href="#projects" class="mobile-menu__link">Projects</a>
+        <a href="#contacts" class="mobile-menu__link">Contacs</a>
+      </nav>
+    </div>
+
+    <main id="home">
+      <!-- Hero Section -->
+      <section class="hero">
+        <video
+          class="hero__video"
+          src="assets/hero-video.mp4"
+          poster="assets/hero-bg.jpg"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          aria-hidden="true"
+        ></video>
+        <div class="hero__overlay" aria-hidden="true"></div>
+        <div class="hero__content">
+          <p class="hero__eyebrow">Welcome to U</p>
+          <h1 class="hero__title">We are a creative studio<br />specializing in Product design</h1>
+          <div class="hero__actions">
+            <a href="#about" class="btn btn--outline-light">About As</a>
+            <a href="#contacts" class="btn btn--ghost-light">Let's Talk</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Intro Text Section -->
+      <section id="about" class="intro-section">
+        <p class="intro-section__text">
+          We develop a product focused on the user, brand and function. <br />
+          Combining strategic thinking with innovative solutions and excellent design. <br />
+          We develop products for tomorrow's world, for startups and corporations.
+        </p>
+        <a href="#process" class="text-link">Show more &gt;</a>
+      </section>
+
+      <!-- Process Banner -->
+      <section id="process" class="process-banner">
+        <p class="process-banner__eyebrow">udesign.studio</p>
+        <h2 class="process-banner__title">We create a product from idea <br />to implementation</h2>
+        <div class="process-banner__actions">
+          <a href="#services" class="btn btn--outline-dark">How we do it ?</a>
+          <a href="#contacts" class="btn btn--ghost-dark">Let's Talk</a>
+        </div>
+      </section>
+
+      <!-- Our Services Section -->
+      <section id="services" class="services">
+        <div class="services__body">
+          <p class="services__label">services of studio:</p>
+          <div class="services__columns">
+            <div class="services__col" tabindex="0">
+              <div class="services__thumb">
+                <img src="assets/Card-Product-design.jpg" alt="Product design" />
+              </div>
+              <h3 class="services__heading">Product design</h3>
+              <ul class="services__list">
+                <li>Industrial design</li>
+                <li>Transport design</li>
+                <li>Engineering</li>
+                <li>Prototyping</li>
+                <li>Audit &amp; Consulting</li>
+              </ul>
+            </div>
+
+            <div class="services__col" tabindex="0">
+              <div class="services__thumb">
+                <img src="assets/Card-Branding.jpg" alt="Branding" />
+              </div>
+              <h3 class="services__heading">Branding</h3>
+              <ul class="services__list">
+                <li>Brand Strategy &amp; Identity</li>
+                <li>Digital design</li>
+                <li>Web &amp; UX/UI design</li>
+                <li>Social Media</li>
+              </ul>
+            </div>
+
+            <div class="services__col" tabindex="0">
+              <div class="services__thumb">
+                <img src="assets/Card-Production.jpg" alt="Production" />
+              </div>
+              <h3 class="services__heading">Production</h3>
+              <ul class="services__list">
+                <li>Photo &amp; Video production</li>
+                <li>3d animation</li>
+                <li>Visualization</li>
+                <li>Motion design</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <p class="services__handle">udesign.studio_</p>
+      </section>
+
+      <!-- Studio Showcase -->
+      <section class="studio-showcase">
+        <div class="studio-showcase__left">
+          <h2 class="studio-showcase__title">Product design<br />studio</h2>
+          <p class="studio-showcase__handle">udesign.studio_</p>
+        </div>
+        <div class="studio-showcase__visual" aria-hidden="true">
+          <img src="assets/studio-showcase-nobg.png" alt="" />
+        </div>
+      </section>
+
+      <!-- Process Description -->
+      <section class="process-description">
+        <p class="process-description__text">
+          We will guide you through the entire product development process: <br />
+          from strategy and concept to design, technology, and usage scenario. <br />
+          Prepare the product for production. Creating visual content and packaging.
+        </p>
+        <a href="#projects" class="text-link">Show more &gt;</a>
+      </section>
+
+      <!-- Portfolio Grid -->
+      <section id="projects" class="portfolio">
+        <div class="portfolio__grid">
+          <a href="#about" class="card">
+            <img src="assets/wix-about-studio.jpg" alt="about studio" />
+            <span class="card__label card__label--ink">about &nbsp;studio</span>
+          </a>
+
+          <a href="#projects" class="card card--bg-ice">
+            <img src="assets/wix-projects.jpg" alt="projects" />
+            <span class="card__label card__label--light">projects</span>
+          </a>
+
+          <a href="#process" class="card card--bg-mist">
+            <img src="assets/wix-process.jpg" alt="process" />
+            <span class="card__label card__label--dark">process</span>
+          </a>
+
+          <a href="#contacts" class="card card--bg-cool">
+            <img src="assets/wix-follow.jpg" alt="follow" />
+            <span class="card__label card__label--dark">follow</span>
+          </a>
+
+          <a href="#projects" class="card card--bg-mist">
+            <img src="assets/wix-projects-for.png" alt="projects for" />
+            <span class="card__label card__label--dark">projects for</span>
+          </a>
+
+          <a href="#projects" class="card card--bg-ice">
+            <img src="assets/wix-headphones.png" alt="headphones" />
+            <span class="card__label card__label--dark">headphones</span>
+          </a>
+
+          <a href="#projects" class="card card--bg-ice">
+            <img src="assets/wix-sketches.jpg" alt="sketches" />
+            <span class="card__label card__label--dark">sketches</span>
+          </a>
+
+          <a href="#projects" class="card card--bg-ice">
+            <img src="assets/wix-smart-mask.png" alt="smart mask" />
+            <span class="card__label card__label--dark">smart mask</span>
+          </a>
+
+          <a href="#projects" class="card card--bg-white">
+            <img src="assets/wix-screwdriver.jpg" alt="screwdriver" />
+            <span class="card__label card__label--dark">screwdriver</span>
+          </a>
+
+          <a href="#projects" class="card card--bg-mist">
+            <img src="assets/wix-boat-interior.jpg" alt="boat interior" />
+            <span class="card__label card__label--light">boat interior</span>
+          </a>
+
+          <a href="#projects" class="card card--bg-slate">
+            <img src="assets/wix-smart-bracelet.png" alt="smart bracelet" />
+            <span class="card__label card__label--dark">smart bracelet</span>
+          </a>
+
+          <a href="#projects" class="card">
+            <img src="assets/wix-branding.jpg" alt="branding" />
+            <span class="card__label card__label--dark">branding</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Follow Studio Section -->
+      <section class="follow-section">
+        <div class="follow-section__left">
+          <div class="follow-section__content">
+            <h2 class="follow-section__title">Follow the studio</h2>
+            <p class="follow-section__desc">
+              Watch us wherever it is convenient for you. Subscribe to our social networks and we will always be in touch.
+            </p>
+            <div class="follow-section__actions">
+              <a href="#contacts" class="btn btn--dark">Instagram</a>
+              <a href="mailto:info.udesign.studio@gmail.com" class="follow-section__link">Write to us</a>
+            </div>
+          </div>
+          <p class="follow-section__handle">udesign.studio_</p>
+        </div>
+        <div class="follow-section__visual">
+          <img src="assets/follow-visual.jpg" alt="U studio projects collage" />
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Dark -->
+    <footer id="contacts" class="footer">
+      <div class="footer__inner">
+        <div class="footer__main">
+          <div class="footer__brand">
+            <a href="#home" class="footer__lockup">
+              <span class="footer__logo">U</span>
+              <span class="footer__brand-name">udesign.studio</span>
+            </a>
+            <p class="footer__tagline">
+              Product design studio.<br />
+              From strategy and concept to production.
+            </p>
+          </div>
+
+          <div class="footer__columns">
+            <div class="footer__col">
+              <p class="footer__label">Navigation</p>
+              <nav class="footer__nav" aria-label="Footer navigation">
+                <a href="#home" class="footer__nav-link footer__nav-link--active">Home</a>
+                <a href="#about" class="footer__nav-link">About</a>
+                <a href="#projects" class="footer__nav-link">Projects</a>
+                <a href="#contacts" class="footer__nav-link">Contacts</a>
+              </nav>
+            </div>
+
+            <div class="footer__col footer__col--contacts">
+              <p class="footer__label">Contacts</p>
+              <a href="mailto:info.udesign.studio@gmail.com" class="footer__email">
+                info.udesign.studio@gmail.com
+              </a>
+              <div class="footer__socials">
+                <a href="#contacts" class="btn btn--white">Telegram</a>
+                <a href="#contacts" class="btn btn--outline-footer">Instagram</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__divider" aria-hidden="true"></div>
+
+        <div class="footer__bottom">
+          <p class="footer__copy">&copy; 2026 udesign.studio</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (() => {
+      const header = document.querySelector(".header");
+      const hero = document.querySelector(".hero");
+      if (!header || !hero) return;
+
+      let lastY = window.scrollY;
+      let ticking = false;
+      let hideTimer = null;
+
+      const clearHideTimer = () => {
+        if (hideTimer !== null) {
+          clearTimeout(hideTimer);
+          hideTimer = null;
+        }
+      };
+
+      const updateHeader = () => {
+        const y = Math.max(window.scrollY, 0);
+        const delta = y - lastY;
+        const heroBottom = hero.offsetTop + hero.offsetHeight - header.offsetHeight;
+        const onSecondBlock = y >= heroBottom;
+
+        if (!onSecondBlock) {
+          clearHideTimer();
+          header.classList.remove("header--scrolled", "header--hidden");
+        } else {
+          header.classList.add("header--scrolled");
+
+          if (Math.abs(delta) > 6) {
+            if (delta > 0) {
+              if (!header.classList.contains("header--hidden") && hideTimer === null) {
+                hideTimer = setTimeout(() => {
+                  header.classList.add("header--hidden");
+                  hideTimer = null;
+                }, 1000);
+              }
+            } else {
+              clearHideTimer();
+              header.classList.remove("header--hidden");
+            }
+          }
+        }
+
+        lastY = y;
+        ticking = false;
+      };
+
+      window.addEventListener(
+        "scroll",
+        () => {
+          if (!ticking) {
+            window.requestAnimationFrame(updateHeader);
+            ticking = true;
+          }
+        },
+        { passive: true }
+      );
+
+      updateHeader();
+
+      // Mobile burger menu
+      const burger = document.querySelector(".burger");
+      const mobileMenu = document.querySelector(".mobile-menu");
+      if (burger && mobileMenu) {
+        const setMenuOpen = (open) => {
+          burger.classList.toggle("burger--open", open);
+          burger.setAttribute("aria-expanded", String(open));
+          burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+          mobileMenu.classList.toggle("mobile-menu--open", open);
+          mobileMenu.setAttribute("aria-hidden", String(!open));
+          document.body.classList.toggle("menu-open", open);
+          header.classList.toggle("header--menu-open", open);
+          if (open) {
+            clearHideTimer();
+            header.classList.remove("header--hidden");
+          }
+        };
+
+        burger.addEventListener("click", () => {
+          const isOpen = burger.classList.contains("burger--open");
+          setMenuOpen(!isOpen);
+        });
+
+        mobileMenu.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", () => setMenuOpen(false));
+        });
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && burger.classList.contains("burger--open")) {
+            setMenuOpen(false);
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
