@@ -1,0 +1,742 @@
+/* About / Services (v2) page — faithful to Figma 172:666 + Mobile 177:999 */
+
+.page-about {
+  background: #ffffff;
+  color: #2c3542;
+}
+
+.header--solid {
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+.header--solid .nav__link {
+  color: #7a8999;
+}
+
+.header--solid .nav__link--active {
+  color: #1d1e1f;
+  font-weight: 600;
+}
+
+.header--solid .brand-mark {
+  color: #1d1e1f;
+}
+
+.header--solid .burger span {
+  background: #1d1e1f;
+}
+
+.about-main {
+  padding-top: 100px;
+}
+
+.about-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-left: 64px;
+  padding-right: 64px;
+}
+
+.about-eyebrow {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #9eafc4;
+}
+
+.about-h2 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #2c3542;
+}
+
+.about-body {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #667182;
+}
+
+.about-lead {
+  margin: 0;
+  max-width: 847px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #667182;
+}
+
+.about-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.about-label-wrap {
+  padding-top: 28px;
+  padding-bottom: 24px;
+}
+
+/* Full-bleed banners */
+.about-banner {
+  width: 100%;
+  overflow: hidden;
+  background: #f5f8fa;
+}
+
+.about-banner img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-banner--hero {
+  aspect-ratio: 1440 / 560;
+  max-height: 620px;
+}
+
+.about-banner--process {
+  aspect-ratio: 1440 / 680;
+  max-height: 740px;
+}
+
+.about-banner--proto {
+  aspect-ratio: 1440 / 556;
+  max-height: 620px;
+}
+
+.about-banner--boat {
+  aspect-ratio: 1440 / 726;
+  max-height: 760px;
+}
+
+.about-banner--boat-showcase {
+  aspect-ratio: 1440 / 828;
+  max-height: 860px;
+}
+
+.about-banner--branding {
+  aspect-ratio: 1440 / 717;
+  max-height: 760px;
+}
+
+.about-banner--prod {
+  aspect-ratio: 1440 / 661;
+  max-height: 720px;
+}
+
+/* About Studio Section */
+.about-studio {
+  padding: 72px 0;
+}
+
+.about-studio .about-eyebrow {
+  margin-bottom: 36px;
+}
+
+.about-studio__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 540px) minmax(0, 700px);
+  justify-content: space-between;
+  align-items: center;
+  gap: 48px;
+}
+
+.about-studio__text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.about-studio__media {
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 700 / 390;
+  background: #f5f8fa;
+}
+
+.about-studio__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Services Overview Section */
+.about-services {
+  padding: 24px 0 80px;
+}
+
+.about-services .about-eyebrow {
+  margin-bottom: 36px;
+}
+
+.about-services__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.about-svc-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.about-svc-card__media {
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 421 / 240;
+  background: #f5f8fa;
+}
+
+.about-svc-card__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-svc-card__title {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #2f3338;
+}
+
+.about-svc-card__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #7a8999;
+}
+
+/* Product Design Process Section */
+.about-process {
+  padding: 64px 0 72px;
+}
+
+.about-process__card {
+  margin-top: 48px;
+  background: #f5f8fa;
+  border-radius: 24px;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: minmax(0, 440px) minmax(0, 1fr);
+  align-items: center;
+  gap: 48px;
+}
+
+.about-process__steps {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.about-step {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.about-step__title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #2c3542;
+}
+
+.about-step__text {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #667182;
+}
+
+.about-process__media {
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 740 / 480;
+  background: #e9eef2;
+}
+
+.about-process__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Prototyping Section */
+.about-prototyping__body {
+  padding-top: 48px;
+  padding-bottom: 72px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Boat Design Section */
+.about-boat__intro {
+  padding-top: 48px;
+  padding-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.about-boat__caption {
+  padding-top: 40px;
+  padding-bottom: 72px;
+}
+
+/* Boat Details Full Strip (matches fixed Figma 175:843) */
+.boat-details {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 49.5% 50.5%;
+  background: #ffffff;
+}
+
+.boat-details__left {
+  padding: 102px 48px 80px 69px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.boat-details__eyebrow {
+  margin: 0 0 52px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #bdcad3;
+}
+
+.boat-details__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.boat-details__list li {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  font-size: clamp(20px, 1.88vw, 27px);
+  font-weight: 700;
+  line-height: 1.2;
+  color: #768c99;
+}
+
+.boat-details__list li::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  flex-shrink: 0;
+  border-radius: 1px;
+  background: #c1ced7;
+}
+
+.boat-details__list--muted {
+  margin-top: 58px;
+}
+
+.boat-details__list--muted li {
+  color: #bdcad3;
+}
+
+.boat-details__list--muted li::before {
+  background: #d4dee5;
+}
+
+.boat-details__right {
+  width: 100%;
+  overflow: hidden;
+}
+
+.boat-details__right img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Branding Section */
+.about-branding__body {
+  padding-top: 48px;
+  padding-bottom: 72px;
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+}
+
+.about-brand-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.about-brand-card {
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 416 / 270;
+  background: #f5f8fa;
+  box-shadow: 3px 12px 9.2px 1px rgba(0, 0, 0, 0.16);
+}
+
+.about-brand-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Production Section */
+.about-production__body {
+  padding-top: 48px;
+  padding-bottom: 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.about-prod-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.about-prod-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.about-prod-card__media {
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 310 / 280;
+  background: #f5f8fa;
+}
+
+.about-prod-card__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-prod-card__caption {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  color: #2c3542;
+}
+
+/* Projects For Section */
+.about-clients {
+  padding: 48px 0 64px;
+}
+
+.about-clients__eyebrow {
+  margin: 0 0 36px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #667182;
+}
+
+.about-clients__logos {
+  display: flex;
+  justify-content: center;
+}
+
+.about-clients__logos img {
+  display: block;
+  width: 100%;
+  max-width: 1018px;
+  height: auto;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .about-container {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+
+  .about-studio__grid,
+  .about-process__card {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .boat-details {
+    grid-template-columns: 1fr;
+  }
+
+  .boat-details__left {
+    order: 2;
+    padding: 48px 32px;
+    background: #f5f8fa;
+  }
+
+  .boat-details__right {
+    order: 1;
+  }
+
+  .about-brand-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .about-prod-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+/* Mobile (matches Services (Mobile) 177:999) */
+@media (max-width: 680px) {
+  .about-main {
+    padding-top: 72px;
+  }
+
+  /* Match 177:999: start straight with services of studio, omit desktop-only hero/about/clients */
+  .about-banner--hero,
+  .about-studio,
+  .about-clients {
+    display: none;
+  }
+
+  .about-container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .about-eyebrow {
+    font-size: 14px;
+  }
+
+  .about-h2 {
+    font-size: 26px;
+  }
+
+  .about-body,
+  .about-lead {
+    font-size: 15px;
+  }
+
+  .about-label-wrap {
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+
+  .about-banner--hero {
+    aspect-ratio: 390 / 220;
+  }
+
+  .about-banner--process,
+  .about-banner--proto {
+    aspect-ratio: 390 / 210;
+  }
+
+  .about-banner--boat,
+  .about-banner--branding {
+    aspect-ratio: 390 / 200;
+  }
+
+  .about-banner--boat-showcase {
+    aspect-ratio: 390 / 224;
+  }
+
+  .about-banner--prod {
+    aspect-ratio: 390 / 260;
+  }
+
+  .about-studio {
+    padding: 36px 0 40px;
+  }
+
+  .about-studio .about-eyebrow {
+    margin-bottom: 20px;
+  }
+
+  .about-studio__grid {
+    gap: 24px;
+  }
+
+  .about-studio__media {
+    border-radius: 14px;
+  }
+
+  .about-services {
+    padding: 16px 0 48px;
+  }
+
+  .about-services .about-eyebrow {
+    margin-bottom: 24px;
+  }
+
+  .about-services__grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .about-svc-card {
+    gap: 16px;
+  }
+
+  .about-svc-card__media {
+    border-radius: 14px;
+  }
+
+  .about-svc-card__title {
+    font-size: 26px;
+  }
+
+  .about-svc-card__list {
+    font-size: 15px;
+    gap: 8px;
+  }
+
+  .about-process {
+    padding: 36px 0 48px;
+  }
+
+  .about-process__card {
+    margin-top: 28px;
+    padding: 16px;
+    border-radius: 18px;
+    gap: 24px;
+  }
+
+  .about-process__media {
+    order: -1;
+    border-radius: 14px;
+  }
+
+  .about-process__steps {
+    gap: 24px;
+  }
+
+  .about-step__text {
+    font-size: 14px;
+    font-weight: 400;
+  }
+
+  .about-prototyping__body {
+    padding-top: 32px;
+    padding-bottom: 48px;
+    gap: 14px;
+  }
+
+  .about-boat__intro {
+    padding-top: 28px;
+    padding-bottom: 28px;
+    gap: 12px;
+  }
+
+  .boat-details__left {
+    padding: 36px 20px 40px;
+  }
+
+  .boat-details__eyebrow {
+    margin-bottom: 20px;
+    font-size: 15px;
+  }
+
+  .boat-details__list {
+    gap: 16px;
+  }
+
+  .boat-details__list li {
+    gap: 18px;
+    font-size: 17px;
+  }
+
+  .boat-details__list li::before {
+    width: 7px;
+    height: 7px;
+  }
+
+  .boat-details__list--muted {
+    margin-top: 24px;
+  }
+
+  .about-boat__caption {
+    padding-top: 28px;
+    padding-bottom: 48px;
+  }
+
+  .about-branding__body,
+  .about-production__body {
+    padding-top: 28px;
+    padding-bottom: 48px;
+    gap: 24px;
+  }
+
+  .about-brand-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .about-brand-card {
+    border-radius: 12px;
+    box-shadow: 2px 6px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .about-prod-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 12px;
+  }
+
+  .about-prod-card {
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .about-prod-card__media {
+    border-radius: 12px;
+  }
+
+  .about-prod-card__caption {
+    font-size: 13px;
+    text-align: left;
+    color: #667182;
+  }
+
+  .about-clients {
+    padding: 32px 0 40px;
+  }
+
+  .about-clients__eyebrow {
+    margin-bottom: 20px;
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — U Product Design Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=18" />
+  <link rel="stylesheet" href="about.css?v=2" />
+  <link rel="stylesheet" href="editor.css?v=1" />
+</head>
+<body class="page-about">
+  <div class="page">
+    <!-- Header (matches shared Home header, light solid bar) -->
+    <header class="header header--solid header--scrolled">
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="about.html" class="nav__link nav__link--active">About</a>
+        <a href="index.html#projects" class="nav__link">Projects</a>
+        <a href="#contacts" class="nav__link">Contacts</a>
+      </nav>
+      <a href="index.html" class="brand-mark" aria-label="U studio home">U</a>
+      <button
+        type="button"
+        class="burger"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+      <nav class="mobile-menu__nav" aria-label="Mobile navigation">
+        <a href="index.html" class="mobile-menu__link">Home</a>
+        <a href="about.html" class="mobile-menu__link mobile-menu__link--active">About</a>
+        <a href="index.html#projects" class="mobile-menu__link">Projects</a>
+        <a href="#contacts" class="mobile-menu__link">Contacts</a>
+      </nav>
+    </div>
+
+    <main class="about-main">
+      <!-- Services Hero Banner -->
+      <section class="about-banner about-banner--hero" aria-label="Studio workspace banner">
+        <img src="assets/about-hero.jpg" alt="U studio product design showcase"  decoding="async" />
+      </section>
+
+      <!-- About Studio Section -->
+      <section class="about-section about-studio">
+        <div class="about-container">
+          <p class="about-eyebrow">about studio:</p>
+          <div class="about-studio__grid">
+            <div class="about-studio__text">
+              <h1 class="about-h2">We are a creative studio specializing in product design</h1>
+              <p class="about-body">
+                We develop a product focused on the user, brand and function. Combining strategic
+                thinking with innovative solutions and excellent design. We develop products for
+                tomorrow's world, for startups and corporations. No matter what business idea you
+                have, we will put it in the right form.
+              </p>
+            </div>
+            <div class="about-studio__media">
+              <img src="assets/about-studio-img.jpg" alt="Designer working on industrial product concepts"  loading="lazy"  decoding="async" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Overview Section -->
+      <section class="about-section about-services">
+        <div class="about-container">
+          <p class="about-eyebrow">services of studio:</p>
+          <div class="about-services__grid">
+            <article class="about-svc-card">
+              <div class="about-svc-card__media">
+                <img src="assets/about-svc-product.jpg" alt="Product design prototypes"  loading="lazy"  decoding="async" />
+              </div>
+              <h2 class="about-svc-card__title">Product design</h2>
+              <ul class="about-svc-card__list">
+                <li>Industrial design</li>
+                <li>Transport design</li>
+                <li>Engineering</li>
+                <li>Prototyping</li>
+                <li>Audit &amp; Consulting</li>
+              </ul>
+            </article>
+
+            <article class="about-svc-card">
+              <div class="about-svc-card__media">
+                <img src="assets/about-svc-branding.jpg" alt="Branding and outdoor visual identity"  loading="lazy"  decoding="async" />
+              </div>
+              <h2 class="about-svc-card__title">Branding</h2>
+              <ul class="about-svc-card__list">
+                <li>Brand Strategy &amp; Identity</li>
+                <li>Digital design</li>
+                <li>Web &amp; UX/UI design</li>
+                <li>Social Media</li>
+              </ul>
+            </article>
+
+            <article class="about-svc-card">
+              <div class="about-svc-card__media">
+                <img src="assets/about-svc-production.jpg" alt="Photo and video production for smart mask"  loading="lazy"  decoding="async" />
+              </div>
+              <h2 class="about-svc-card__title">Production</h2>
+              <ul class="about-svc-card__list">
+                <li>Photo &amp; Video production</li>
+                <li>3d animation</li>
+                <li>Visualization</li>
+                <li>Motion design</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Product Process Banner -->
+      <section class="about-banner about-banner--process" aria-label="Product design process banner">
+        <img src="assets/about-process-banner.jpg" alt="Cordless tool sketching on display tablet"  loading="lazy"  decoding="async" />
+      </section>
+
+      <!-- Product Design Process Section -->
+      <section class="about-section about-process">
+        <div class="about-container">
+          <div class="about-intro">
+            <h2 class="about-h2">Product design process</h2>
+            <p class="about-lead">
+              We will guide you through the entire product development process: from strategy and
+              concept to design, technology, and usage scenario. Prepare the product for
+              production. Creating visual content and packaging.
+            </p>
+          </div>
+
+          <div class="about-process__card">
+            <div class="about-process__steps">
+              <div class="about-step">
+                <h3 class="about-step__title">Engineering</h3>
+                <p class="about-step__text">
+                  We also develop the product from an engineering point of view. This allows us to
+                  take a realistic view of creation at the early stages of design.
+                </p>
+              </div>
+              <div class="about-step">
+                <h3 class="about-step__title">3D modeling</h3>
+                <p class="about-step__text">
+                  We create a 3D model of the product to visualize form, proportions, and assembly
+                  before prototyping.
+                </p>
+              </div>
+            </div>
+            <div class="about-process__media">
+              <img src="assets/about-process-img.jpg?v=2" alt="3D modeling and CAD engineering review"  loading="lazy"  decoding="async" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Prototyping Section -->
+      <section class="about-prototyping">
+        <div class="about-banner about-banner--proto">
+          <img src="assets/about-proto-banner.jpg" alt="Physical prototypes lineup on studio desk"  loading="lazy"  decoding="async" />
+        </div>
+        <div class="about-container about-prototyping__body">
+          <h2 class="about-h2">Prototyping</h2>
+          <p class="about-lead">
+            Physical prototypes help test ergonomics, proportions, assembly, and real-world
+            materials before moving into tooling and serial manufacturing.
+          </p>
+        </div>
+      </section>
+
+      <!-- Boat Design Section -->
+      <section class="about-boat">
+        <div class="about-container about-label-wrap">
+          <p class="about-eyebrow">boat design:</p>
+        </div>
+
+        <div class="about-banner about-banner--boat">
+          <img src="assets/about-boat-hero.jpg" alt="Boat design digital sketching on tablet"  loading="lazy"  decoding="async" />
+        </div>
+
+        <div class="about-container about-boat__intro">
+          <h2 class="about-h2">Boat design</h2>
+          <p class="about-lead">
+            From initial hull sketches and layout ergonomics to detailed 3D visualization and
+            production supervision.
+          </p>
+        </div>
+
+        <!-- Boat Details Full Strip (matches fixed Figma 175:843) -->
+        <div class="boat-details">
+          <div class="boat-details__left">
+            <p class="boat-details__eyebrow">services:</p>
+            <ul class="boat-details__list">
+              <li>Research</li>
+              <li>Sketching &amp; Visual Exploration</li>
+              <li>3D modeling &amp; Visualization</li>
+              <li>Art Direction for Engineering</li>
+              <li>Audit &amp; Consulting</li>
+            </ul>
+            <ul class="boat-details__list boat-details__list--muted">
+              <li>Branding</li>
+              <li>Media production</li>
+            </ul>
+          </div>
+          <div class="boat-details__right">
+            <img src="assets/about-boat-collage.jpg" alt="Boat design sketches, 3D renders, and cockpit interior collage"  loading="lazy"  decoding="async" />
+          </div>
+        </div>
+
+        <div class="about-banner about-banner--boat-showcase">
+          <img src="assets/about-boat-showcase.jpg" alt="Boat hull exterior concept renders"  loading="lazy"  decoding="async" />
+        </div>
+
+        <div class="about-container about-boat__caption">
+          <p class="about-lead">
+            Every detail — from hull geometry to interior ergonomics and finishing materials — is
+            supervised through prototyping and production.
+          </p>
+        </div>
+      </section>
+
+      <!-- Branding Section -->
+      <section class="about-branding">
+        <div class="about-container about-label-wrap">
+          <p class="about-eyebrow">branding:</p>
+        </div>
+
+        <div class="about-banner about-banner--branding">
+          <img src="assets/about-branding-hero.jpg" alt="Zest brand book mockup"  loading="lazy"  decoding="async" />
+        </div>
+
+        <div class="about-container about-branding__body">
+          <div class="about-intro">
+            <h2 class="about-h2">Branding &amp; Identity</h2>
+            <p class="about-lead">
+              Visual systems, brand books, digital design, websites, and packaging aligned with the
+              physical product.
+            </p>
+          </div>
+
+          <div class="about-brand-grid">
+            <div class="about-brand-card">
+              <img src="assets/about-brand-1.jpg" alt="Brand identity system overview"  loading="lazy"  decoding="async" />
+            </div>
+            <div class="about-brand-card">
+              <img src="assets/about-brand-2.jpg" alt="Brand logo and typography showcase"  loading="lazy"  decoding="async" />
+            </div>
+            <div class="about-brand-card">
+              <img src="assets/about-brand-3.jpg" alt="Web hero design for Rox Boats"  loading="lazy"  decoding="async" />
+            </div>
+            <div class="about-brand-card">
+              <img src="assets/about-brand-4.jpg" alt="Transport design visual presentation"  loading="lazy"  decoding="async" />
+            </div>
+            <div class="about-brand-card">
+              <img src="assets/about-brand-5.jpg" alt="Outdoor billboard branding"  loading="lazy"  decoding="async" />
+            </div>
+            <div class="about-brand-card">
+              <img src="assets/about-brand-6.jpg" alt="Brand strategy poster"  loading="lazy"  decoding="async" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Production Section -->
+      <section class="about-production">
+        <div class="about-container about-label-wrap">
+          <p class="about-eyebrow">production:</p>
+        </div>
+
+        <div class="about-banner about-banner--prod">
+          <img src="assets/about-prod-hero.jpg" alt="Smart mask production lifestyle shoot"  loading="lazy"  decoding="async" />
+        </div>
+
+        <div class="about-container about-production__body">
+          <div class="about-intro">
+            <h2 class="about-h2">Production</h2>
+            <p class="about-lead">
+              We produce photorealistic renders, studio photo and video, 3D animations, and
+              launch-ready visual content tailored to every product.
+            </p>
+          </div>
+
+          <div class="about-prod-grid">
+            <article class="about-prod-card">
+              <div class="about-prod-card__media">
+                <img src="assets/about-prod-1.jpg" alt="Photo and video production"  loading="lazy"  decoding="async" />
+              </div>
+              <p class="about-prod-card__caption">Photo &amp; Video production</p>
+            </article>
+            <article class="about-prod-card">
+              <div class="about-prod-card__media">
+                <img src="assets/about-prod-2.jpg" alt="3D visualization"  loading="lazy"  decoding="async" />
+              </div>
+              <p class="about-prod-card__caption">3D visualization</p>
+            </article>
+            <article class="about-prod-card">
+              <div class="about-prod-card__media">
+                <img src="assets/about-prod-3.jpg" alt="Motion design"  loading="lazy"  decoding="async" />
+              </div>
+              <p class="about-prod-card__caption">Motion design</p>
+            </article>
+            <article class="about-prod-card">
+              <div class="about-prod-card__media">
+                <img src="assets/about-prod-4.jpg" alt="Promo content"  loading="lazy"  decoding="async" />
+              </div>
+              <p class="about-prod-card__caption">Promo content</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects For Section -->
+      <section class="about-clients">
+        <div class="about-container">
+          <p class="about-clients__eyebrow">projects for</p>
+          <div class="about-clients__logos">
+            <img src="assets/about-client-logos.png" alt="Partner and client logos"  loading="lazy"  decoding="async" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Follow Studio Section -->
+      <section class="follow-section">
+        <div class="follow-section__left">
+          <div class="follow-section__content">
+            <h2 class="follow-section__title">Follow the studio</h2>
+            <p class="follow-section__desc">
+              Watch us wherever it is convenient for you. Subscribe to our social networks and we will always be in touch.
+            </p>
+            <div class="follow-section__actions">
+              <a href="#contacts" class="btn btn--dark">Instagram</a>
+              <a href="mailto:info.udesign.studio@gmail.com" class="follow-section__link">Write to us</a>
+            </div>
+          </div>
+          <p class="follow-section__handle">udesign.studio_</p>
+        </div>
+        <div class="follow-section__visual">
+          <img src="assets/follow-visual.jpg" alt="U studio projects collage"  loading="lazy"  decoding="async" />
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Dark -->
+    <footer id="contacts" class="footer">
+      <div class="footer__inner">
+        <div class="footer__main">
+          <div class="footer__brand">
+            <a href="index.html" class="footer__lockup">
+              <span class="footer__logo">U</span>
+              <span class="footer__brand-name">udesign.studio</span>
+            </a>
+            <p class="footer__tagline">
+              Product design studio.<br />
+              From strategy and concept to production.
+            </p>
+          </div>
+
+          <div class="footer__columns">
+            <div class="footer__col">
+              <p class="footer__label">Navigation</p>
+              <nav class="footer__nav" aria-label="Footer navigation">
+                <a href="index.html" class="footer__nav-link">Home</a>
+                <a href="about.html" class="footer__nav-link footer__nav-link--active">About</a>
+                <a href="index.html#projects" class="footer__nav-link">Projects</a>
+                <a href="#contacts" class="footer__nav-link">Contacts</a>
+              </nav>
+            </div>
+
+            <div class="footer__col footer__col--contacts">
+              <p class="footer__label">Contacts</p>
+              <a href="mailto:info.udesign.studio@gmail.com" class="footer__email">
+                info.udesign.studio@gmail.com
+              </a>
+              <div class="footer__socials">
+                <a href="#contacts" class="btn btn--white">Telegram</a>
+                <a href="#contacts" class="btn btn--outline-footer">Instagram</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__divider" aria-hidden="true"></div>
+
+        <div class="footer__bottom">
+          <p class="footer__copy">&copy; 2026 udesign.studio</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (() => {
+      const header = document.querySelector(".header");
+      const burger = document.querySelector(".burger");
+      const mobileMenu = document.querySelector(".mobile-menu");
+
+      // Smart hide header on scroll down (1s delay), reveal on scroll up
+      if (header) {
+        let lastY = window.scrollY;
+        let ticking = false;
+        let hideTimer = null;
+
+        const clearHideTimer = () => {
+          if (hideTimer !== null) {
+            clearTimeout(hideTimer);
+            hideTimer = null;
+          }
+        };
+
+        const updateHeader = () => {
+          const y = Math.max(window.scrollY, 0);
+          const delta = y - lastY;
+
+          if (y < 80) {
+            clearHideTimer();
+            header.classList.remove("header--hidden");
+          } else if (Math.abs(delta) > 6) {
+            if (delta > 0 && !header.classList.contains("header--menu-open")) {
+              if (!header.classList.contains("header--hidden") && hideTimer === null) {
+                hideTimer = setTimeout(() => {
+                  header.classList.add("header--hidden");
+                  hideTimer = null;
+                }, 1000);
+              }
+            } else if (delta < 0) {
+              clearHideTimer();
+              header.classList.remove("header--hidden");
+            }
+          }
+
+          lastY = y;
+          ticking = false;
+        };
+
+        window.addEventListener(
+          "scroll",
+          () => {
+            if (!ticking) {
+              window.requestAnimationFrame(updateHeader);
+              ticking = true;
+            }
+          },
+          { passive: true }
+        );
+      }
+
+      // Mobile burger menu
+      if (burger && mobileMenu && header) {
+        const setMenuOpen = (open) => {
+          burger.classList.toggle("burger--open", open);
+          burger.setAttribute("aria-expanded", String(open));
+          burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+          mobileMenu.classList.toggle("mobile-menu--open", open);
+          mobileMenu.setAttribute("aria-hidden", String(!open));
+          document.body.classList.toggle("menu-open", open);
+          header.classList.toggle("header--menu-open", open);
+          if (open) header.classList.remove("header--hidden");
+        };
+
+        burger.addEventListener("click", () => {
+          setMenuOpen(!burger.classList.contains("burger--open"));
+        });
+
+        mobileMenu.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", () => {
+            const href = link.getAttribute("href") || "";
+            if (href.startsWith("#")) {
+              setMenuOpen(false);
+            }
+          });
+        });
+
+        window.addEventListener("pageshow", () => {
+          if (burger.classList.contains("burger--open")) {
+            setMenuOpen(false);
+          }
+        });
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && burger.classList.contains("burger--open")) {
+            setMenuOpen(false);
+          }
+        });
+      }
+    })();
+  </script>
+  <script src="scroll-anim.js?v=1"></script>
+  <script src="editor.js?v=2"></script>
+</body>
+</html>

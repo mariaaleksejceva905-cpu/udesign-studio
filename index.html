@@ -10,7 +10,8 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <link rel="stylesheet" href="styles.css?v=18" />
+  <link rel="stylesheet" href="editor.css?v=1" />
 </head>
 <body>
   <div class="page">
@@ -18,7 +19,7 @@
     <header class="header">
       <nav class="nav" aria-label="Primary">
         <a href="#home" class="nav__link nav__link--active">Home</a>
-        <a href="#about" class="nav__link">About</a>
+        <a href="about.html" class="nav__link">About</a>
         <a href="#projects" class="nav__link">Projects</a>
         <a href="#contacts" class="nav__link">Contacs</a>
       </nav>
@@ -40,7 +41,7 @@
     <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
       <nav class="mobile-menu__nav" aria-label="Mobile navigation">
         <a href="#home" class="mobile-menu__link mobile-menu__link--active">Home</a>
-        <a href="#about" class="mobile-menu__link">About</a>
+        <a href="about.html" class="mobile-menu__link">About</a>
         <a href="#projects" class="mobile-menu__link">Projects</a>
         <a href="#contacts" class="mobile-menu__link">Contacs</a>
       </nav>
@@ -51,8 +52,7 @@
       <section class="hero">
         <video
           class="hero__video"
-          src="assets/hero-video.mp4"
-          poster="assets/hero-bg.jpg"
+          src="assets/hero-video.mp4?v=2"
           autoplay
           muted
           loop
@@ -65,7 +65,7 @@
           <p class="hero__eyebrow">Welcome to U</p>
           <h1 class="hero__title">We are a creative studio<br />specializing in Product design</h1>
           <div class="hero__actions">
-            <a href="#about" class="btn btn--outline-light">About As</a>
+            <a href="about.html" class="btn btn--outline-light">About As</a>
             <a href="#contacts" class="btn btn--ghost-light">Let's Talk</a>
           </div>
         </div>
@@ -81,13 +81,32 @@
         <a href="#process" class="text-link">Show more &gt;</a>
       </section>
 
-      <!-- Process Banner -->
-      <section id="process" class="process-banner">
-        <p class="process-banner__eyebrow">udesign.studio</p>
-        <h2 class="process-banner__title">We create a product from idea <br />to implementation</h2>
-        <div class="process-banner__actions">
-          <a href="#services" class="btn btn--outline-dark">How we do it ?</a>
-          <a href="#contacts" class="btn btn--ghost-dark">Let's Talk</a>
+      <!-- Process Banner (Carousel 1: fixed text) -->
+      <section id="process" class="process-banner carousel" data-carousel="process" data-interval="4500" aria-label="Studio process gallery">
+        <div class="carousel__slides">
+          <div class="carousel__slide carousel__slide--active">
+            <img src="assets/carousel1-slide1.jpg" alt="Zest smart mask prototypes and design prints on studio table"  decoding="async" />
+          </div>
+          <div class="carousel__slide">
+            <img src="assets/carousel1-slide2.jpg" alt="Designer reviewing cordless drill 3D model in the studio"  loading="lazy"  decoding="async" />
+          </div>
+          <div class="carousel__slide">
+            <img src="assets/carousel1-slide3.jpg" alt="3D-printed drill prototypes with bound design sheets"  loading="lazy"  decoding="async" />
+          </div>
+        </div>
+        <div class="process-banner__overlay" aria-hidden="true"></div>
+        <div class="process-banner__content">
+          <p class="process-banner__eyebrow">udesign.studio</p>
+          <h2 class="process-banner__title">We create a product from idea <br />to implementation</h2>
+          <div class="process-banner__actions">
+            <a href="#services" class="btn btn--outline-dark">How we do it ?</a>
+            <a href="#contacts" class="btn btn--ghost-dark">Let's Talk</a>
+          </div>
+        </div>
+        <div class="carousel__dots" role="tablist" aria-label="Process slides">
+          <button type="button" class="carousel__dot carousel__dot--active" aria-label="Slide 1" aria-selected="true"></button>
+          <button type="button" class="carousel__dot" aria-label="Slide 2" aria-selected="false"></button>
+          <button type="button" class="carousel__dot" aria-label="Slide 3" aria-selected="false"></button>
         </div>
       </section>
 
@@ -98,9 +117,15 @@
           <div class="services__columns">
             <div class="services__col" tabindex="0">
               <div class="services__thumb">
-                <img src="assets/Card-Product-design.jpg" alt="Product design" />
+                <img src="assets/Card-Product-design.jpg" alt="Product design"  loading="lazy"  decoding="async" />
               </div>
-              <h3 class="services__heading">Product design</h3>
+              <h3 class="services__heading">
+                <span>Product design</span>
+                <svg class="services__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="8 7 17 7 17 16"></polyline>
+                </svg>
+              </h3>
               <ul class="services__list">
                 <li>Industrial design</li>
                 <li>Transport design</li>
@@ -112,9 +137,15 @@
 
             <div class="services__col" tabindex="0">
               <div class="services__thumb">
-                <img src="assets/Card-Branding.jpg" alt="Branding" />
+                <img src="assets/Card-Branding.jpg" alt="Branding"  loading="lazy"  decoding="async" />
               </div>
-              <h3 class="services__heading">Branding</h3>
+              <h3 class="services__heading">
+                <span>Branding</span>
+                <svg class="services__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="8 7 17 7 17 16"></polyline>
+                </svg>
+              </h3>
               <ul class="services__list">
                 <li>Brand Strategy &amp; Identity</li>
                 <li>Digital design</li>
@@ -125,9 +156,15 @@
 
             <div class="services__col" tabindex="0">
               <div class="services__thumb">
-                <img src="assets/Card-Production.jpg" alt="Production" />
+                <img src="assets/Card-Production.jpg" alt="Production"  loading="lazy"  decoding="async" />
               </div>
-              <h3 class="services__heading">Production</h3>
+              <h3 class="services__heading">
+                <span>Production</span>
+                <svg class="services__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="8 7 17 7 17 16"></polyline>
+                </svg>
+              </h3>
               <ul class="services__list">
                 <li>Photo &amp; Video production</li>
                 <li>3d animation</li>
@@ -137,17 +174,42 @@
             </div>
           </div>
         </div>
-        <p class="services__handle">udesign.studio_</p>
       </section>
 
-      <!-- Studio Showcase -->
-      <section class="studio-showcase">
-        <div class="studio-showcase__left">
-          <h2 class="studio-showcase__title">Product design<br />studio</h2>
-          <p class="studio-showcase__handle">udesign.studio_</p>
+      <!-- Studio Showcase (Carousel 2: per-slide text) -->
+      <section class="studio-showcase carousel" data-carousel="showcase" data-interval="4500" aria-label="Featured studio projects">
+        <div class="carousel__slides">
+          <div class="carousel__slide carousel__slide--active studio-showcase__slide--intro">
+            <div class="studio-showcase__left">
+              <h2 class="studio-showcase__title">Product design<br />studio</h2>
+              <p class="studio-showcase__handle">udesign.studio_</p>
+            </div>
+            <div class="studio-showcase__visual" aria-hidden="true">
+              <img src="assets/studio-showcase-nobg.png" alt=""  loading="lazy"  decoding="async" />
+            </div>
+          </div>
+
+          <div class="carousel__slide studio-showcase__slide--photo">
+            <img class="studio-showcase__bg studio-showcase__bg--top" src="assets/carousel2-slide2.jpg" alt="Zest smart mask worn outdoors"  loading="lazy"  decoding="async" />
+            <div class="studio-showcase__label studio-showcase__label--zest">ze<span>st</span> mask<sup>&trade;</sup></div>
+          </div>
+
+          <div class="carousel__slide studio-showcase__slide--photo">
+            <img class="studio-showcase__bg" src="assets/carousel2-slide3.jpg" alt="Bound cordless screwdriver product render"  loading="lazy"  decoding="async" />
+            <div class="studio-showcase__label studio-showcase__label--bound">bound</div>
+          </div>
+
+          <div class="carousel__slide studio-showcase__slide--photo">
+            <img class="studio-showcase__bg" src="assets/carousel2-slide4.jpg" alt="Arctic boat helm interior"  loading="lazy"  decoding="async" />
+            <div class="studio-showcase__label studio-showcase__label--arctic">Arctic</div>
+          </div>
         </div>
-        <div class="studio-showcase__visual" aria-hidden="true">
-          <img src="assets/studio-showcase-nobg.png" alt="" />
+
+        <div class="carousel__dots" role="tablist" aria-label="Featured project slides">
+          <button type="button" class="carousel__dot carousel__dot--active" aria-label="Slide 1: Product design studio" aria-selected="true"></button>
+          <button type="button" class="carousel__dot" aria-label="Slide 2: Zest mask" aria-selected="false"></button>
+          <button type="button" class="carousel__dot" aria-label="Slide 3: bound" aria-selected="false"></button>
+          <button type="button" class="carousel__dot" aria-label="Slide 4: Arctic" aria-selected="false"></button>
         </div>
       </section>
 
@@ -165,62 +227,62 @@
       <section id="projects" class="portfolio">
         <div class="portfolio__grid">
           <a href="#about" class="card">
-            <img src="assets/wix-about-studio.jpg" alt="about studio" />
+            <img src="assets/wix-about-studio.jpg" alt="about studio"  loading="lazy"  decoding="async" />
             <span class="card__label card__label--ink">about &nbsp;studio</span>
           </a>
 
           <a href="#projects" class="card card--bg-ice">
-            <img src="assets/wix-projects.jpg" alt="projects" />
+            <img src="assets/wix-projects.jpg" alt="projects"  loading="lazy"  decoding="async" />
             <span class="card__label card__label--light">projects</span>
           </a>
 
           <a href="#process" class="card card--bg-mist">
-            <img src="assets/wix-process.jpg" alt="process" />
+            <img src="assets/wix-process.jpg" alt="process"  loading="lazy"  decoding="async" />
             <span class="card__label card__label--dark">process</span>
           </a>
 
           <a href="#contacts" class="card card--bg-cool">
-            <img src="assets/wix-follow.jpg" alt="follow" />
+            <img src="assets/wix-follow.jpg" alt="follow"  loading="lazy"  decoding="async" />
             <span class="card__label card__label--dark">follow</span>
           </a>
 
           <a href="#projects" class="card card--bg-mist">
-            <img src="assets/wix-projects-for.png" alt="projects for" />
+            <img src="assets/wix-projects-for.png" alt="projects for"  loading="lazy"  decoding="async" />
             <span class="card__label card__label--dark">projects for</span>
           </a>
 
           <a href="#projects" class="card card--bg-ice">
-            <img src="assets/wix-headphones.png" alt="headphones" />
+            <img src="assets/wix-headphones.png" alt="headphones"  loading="lazy"  decoding="async" />
             <span class="card__label card__label--dark">headphones</span>
           </a>
 
           <a href="#projects" class="card card--bg-ice">
-            <img src="assets/wix-sketches.jpg" alt="sketches" />
+            <img src="assets/wix-sketches.jpg" alt="sketches"  loading="lazy"  decoding="async" />
             <span class="card__label card__label--dark">sketches</span>
           </a>
 
           <a href="#projects" class="card card--bg-ice">
-            <img src="assets/wix-smart-mask.png" alt="smart mask" />
+            <img src="assets/wix-smart-mask.png" alt="smart mask"  loading="lazy"  decoding="async" />
             <span class="card__label card__label--dark">smart mask</span>
           </a>
 
           <a href="#projects" class="card card--bg-white">
-            <img src="assets/wix-screwdriver.jpg" alt="screwdriver" />
+            <img src="assets/wix-screwdriver.jpg" alt="screwdriver"  loading="lazy"  decoding="async" />
             <span class="card__label card__label--dark">screwdriver</span>
           </a>
 
           <a href="#projects" class="card card--bg-mist">
-            <img src="assets/wix-boat-interior.jpg" alt="boat interior" />
+            <img src="assets/wix-boat-interior.jpg" alt="boat interior"  loading="lazy"  decoding="async" />
             <span class="card__label card__label--light">boat interior</span>
           </a>
 
           <a href="#projects" class="card card--bg-slate">
-            <img src="assets/wix-smart-bracelet.png" alt="smart bracelet" />
+            <img src="assets/wix-smart-bracelet.png" alt="smart bracelet"  loading="lazy"  decoding="async" />
             <span class="card__label card__label--dark">smart bracelet</span>
           </a>
 
           <a href="#projects" class="card">
-            <img src="assets/wix-branding.jpg" alt="branding" />
+            <img src="assets/wix-branding.jpg" alt="branding"  loading="lazy"  decoding="async" />
             <span class="card__label card__label--dark">branding</span>
           </a>
         </div>
@@ -242,7 +304,7 @@
           <p class="follow-section__handle">udesign.studio_</p>
         </div>
         <div class="follow-section__visual">
-          <img src="assets/follow-visual.jpg" alt="U studio projects collage" />
+          <img src="assets/follow-visual.jpg" alt="U studio projects collage"  loading="lazy"  decoding="async" />
         </div>
       </section>
     </main>
@@ -267,7 +329,7 @@
               <p class="footer__label">Navigation</p>
               <nav class="footer__nav" aria-label="Footer navigation">
                 <a href="#home" class="footer__nav-link footer__nav-link--active">Home</a>
-                <a href="#about" class="footer__nav-link">About</a>
+                <a href="about.html" class="footer__nav-link">About</a>
                 <a href="#projects" class="footer__nav-link">Projects</a>
                 <a href="#contacts" class="footer__nav-link">Contacts</a>
               </nav>
@@ -380,7 +442,18 @@
         });
 
         mobileMenu.querySelectorAll("a").forEach((link) => {
-          link.addEventListener("click", () => setMenuOpen(false));
+          link.addEventListener("click", () => {
+            const href = link.getAttribute("href") || "";
+            if (href.startsWith("#")) {
+              setMenuOpen(false);
+            }
+          });
+        });
+
+        window.addEventListener("pageshow", () => {
+          if (burger.classList.contains("burger--open")) {
+            setMenuOpen(false);
+          }
         });
 
         document.addEventListener("keydown", (e) => {
@@ -389,7 +462,83 @@
           }
         });
       }
+
+      // Carousels (auto crossfade + dot controls + touch swipe)
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      document.querySelectorAll(".carousel").forEach((carousel) => {
+        const slides = Array.from(carousel.querySelectorAll(".carousel__slide"));
+        const dots = Array.from(carousel.querySelectorAll(".carousel__dot"));
+        if (slides.length < 2) return;
+
+        const intervalMs = Number(carousel.dataset.interval) || 4500;
+        let current = 0;
+        let timer = null;
+        let startX = null;
+
+        const goTo = (index) => {
+          current = (index + slides.length) % slides.length;
+          slides.forEach((slide, i) => {
+            slide.classList.toggle("carousel__slide--active", i === current);
+          });
+          dots.forEach((dot, i) => {
+            const active = i === current;
+            dot.classList.toggle("carousel__dot--active", active);
+            dot.setAttribute("aria-selected", String(active));
+          });
+        };
+
+        const stop = () => {
+          if (timer !== null) {
+            clearInterval(timer);
+            timer = null;
+          }
+        };
+
+        const start = () => {
+          if (reduceMotion) return;
+          stop();
+          timer = setInterval(() => goTo(current + 1), intervalMs);
+        };
+
+        dots.forEach((dot, i) => {
+          dot.addEventListener("click", () => {
+            goTo(i);
+            start();
+          });
+        });
+
+        carousel.addEventListener("mouseenter", stop);
+        carousel.addEventListener("mouseleave", start);
+        carousel.addEventListener("focusin", stop);
+        carousel.addEventListener("focusout", start);
+
+        carousel.addEventListener(
+          "touchstart",
+          (e) => {
+            if (e.touches.length === 1) startX = e.touches[0].clientX;
+          },
+          { passive: true }
+        );
+
+        carousel.addEventListener(
+          "touchend",
+          (e) => {
+            if (startX === null || e.changedTouches.length !== 1) return;
+            const diff = e.changedTouches[0].clientX - startX;
+            startX = null;
+            if (Math.abs(diff) > 40) {
+              goTo(diff < 0 ? current + 1 : current - 1);
+              start();
+            }
+          },
+          { passive: true }
+        );
+
+        start();
+      });
     })();
   </script>
+  <script src="scroll-anim.js?v=1"></script>
+  <script src="editor.js?v=2"></script>
 </body>
 </html>
